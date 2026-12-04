@@ -438,6 +438,8 @@ PlayableDirector:
     value: {fileID: 2085848985}
   - key: {fileID: 7423551665608124545, guid: 77ac8960896baec44853e129e45eb24c, type: 2}
     value: {fileID: 1469174405}
+  - key: {fileID: 5508758711024943851, guid: 77ac8960896baec44853e129e45eb24c, type: 2}
+    value: {fileID: 0}
   m_ExposedReferences:
     m_References: []
 --- !u!1 &164550108
@@ -2342,7 +2344,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: OH NO ANOTHER TEST
+  m_text: 
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: a65bc5f9b568b314aabcf5e483f330ec, type: 2}
   m_sharedMaterial: {fileID: -8573815482569657360, guid: a65bc5f9b568b314aabcf5e483f330ec, type: 2}
@@ -2351,8 +2353,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 2164260863
-  m_fontColor: {r: 1, g: 1, b: 1, a: 0.5}
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 0}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -2820,6 +2822,10 @@ PlayableDirector:
     value: {fileID: 2085848985}
   - key: {fileID: -4380740865899377481, guid: 0e0a89b4191cca14e9de12fe56a25a0c, type: 2}
     value: {fileID: 2085848990}
+  - key: {fileID: 4215101408984107689, guid: 0e0a89b4191cca14e9de12fe56a25a0c, type: 2}
+    value: {fileID: 0}
+  - key: {fileID: -2422638900812398955, guid: 0e0a89b4191cca14e9de12fe56a25a0c, type: 2}
+    value: {fileID: 1469174405}
   m_ExposedReferences:
     m_References: []
 --- !u!1 &1904376380 stripped
