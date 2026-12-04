@@ -1,3 +1,4 @@
+using UnityEditor;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
@@ -47,7 +48,11 @@ public class PauseMenu : MonoBehaviour
 
     public void QuitGame()
     {
-        Debug.Log("Quiting game! Does not work in editor");
+#if UNITY_EDITOR
+        Debug.Log("ExitPlaymode! (Quit does not work in editor)");
+        EditorApplication.ExitPlaymode();
+#else
         Application.Quit();
+#endif
     }
 }

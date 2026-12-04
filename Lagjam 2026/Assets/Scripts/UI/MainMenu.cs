@@ -1,4 +1,5 @@
 using UnityEngine.SceneManagement;
+using UnityEditor;
 using UnityEngine;
 
 public class MainMenu : MonoBehaviour
@@ -10,7 +11,11 @@ public class MainMenu : MonoBehaviour
 
     public void QuitGame()
     {
-        Debug.Log("QUIT! Doesn't work in editor");
+#if UNITY_EDITOR
+        Debug.Log("ExitPlaymode! (Quit does not work in editor)");
+        EditorApplication.ExitPlaymode();
+#else
         Application.Quit();
+#endif
     }
 }
