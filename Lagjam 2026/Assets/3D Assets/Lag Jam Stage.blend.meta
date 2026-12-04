@@ -3,7 +3,37 @@ guid: 84fef416df26ab840adf77c5ab1552bc
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Gradient Map
+    second: {fileID: 2100000, guid: ecc17082160f67141a0bac9ec7abf1d6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pillar
+    second: {fileID: 2100000, guid: 5a5bf4ed8a3bb574380387dc35b0c384, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Rope
+    second: {fileID: 2100000, guid: cf8a2361cf1e97f45b7022a9899afbf2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Stage Object
+    second: {fileID: 2100000, guid: 064793eee6d3f7a45835f1c02dbe8bc8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Stagefloor
+    second: {fileID: 2100000, guid: 2f649daeae9668e46b12ea4391631670, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Wall
+    second: {fileID: 2100000, guid: c1c896fd562f04b44831c9fa9dec42a9, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
@@ -43,7 +73,7 @@ ModelImporter:
     preBakeTriangleCollisionMesh: 0
     importPhysicalCameras: 1
     importVisibility: 1
-    importBlendShapes: 0
+    importBlendShapes: 1
     importCameras: 1
     importLights: 1
     nodeNameCollisionStrategy: 1
