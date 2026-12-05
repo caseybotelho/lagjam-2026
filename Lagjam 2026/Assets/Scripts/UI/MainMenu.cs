@@ -4,8 +4,10 @@ using UnityEngine;
 
 public class MainMenu : MonoBehaviour
 {
+    public AudioSource menunMusic;
     public void PlayGame()
     {
+        menunMusic.Stop();
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
     }
 
