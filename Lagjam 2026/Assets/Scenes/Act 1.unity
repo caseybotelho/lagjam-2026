@@ -2688,6 +2688,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 875a1d4c2a1c4e848ad58895b717c7e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractableBlueberry
+  bloodySword: 0
 --- !u!1 &784134705 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 797932003064182278, guid: eb15c007cd6c00348b04387590789a93, type: 3}
@@ -3448,6 +3449,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9ea7003660d26214b824f93bd8d1977e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractableScript
+  LimaGate: {fileID: 2106039802}
 --- !u!1 &1035452904
 GameObject:
   m_ObjectHideFlags: 0
@@ -3843,6 +3845,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 105ac011a08a329459b890cea4562b90, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractableBloodySword
+  BlueGate: {fileID: 773570439}
 --- !u!114 &1154497485
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4207,7 +4210,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SampleCursorController
   interactablesManager: {fileID: 546094100}
-  interactiveCursorTexture: {fileID: 10912, guid: 0000000000000000f000000000000000, type: 0}
+  interactiveCursorTexture: {fileID: 2800000, guid: 4bd69440632e1a24b98b21cbef22836b, type: 3}
   newSelectionTransform: {fileID: 0}
   cursorIsInteractive: 0
   DistanceThreshold: 60
@@ -6028,6 +6031,7 @@ MonoBehaviour:
   video3: {fileID: 125237310}
   videoSystem: {fileID: 91171626}
   detectiveID: 0
+  scriptID: 0
 --- !u!1 &2114622119
 GameObject:
   m_ObjectHideFlags: 0

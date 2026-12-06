@@ -3,6 +3,7 @@ using UnityEngine;
 
 public class InteractableScript : MonoBehaviour, IInteractable
 {
+    [SerializeField] public InteractableLimabear LimaGate;
     public static Action OnClickScriptCine1;
     private int _totalClicks = 0; 
 
@@ -17,6 +18,7 @@ public class InteractableScript : MonoBehaviour, IInteractable
         {
             Debug.Log("SCRIPT CINE 1");
             OnClickScriptCine1.Invoke();
+            LimaGate.scriptID = true;          
             _totalClicks ++;
             
         }

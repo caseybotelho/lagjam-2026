@@ -3,6 +3,7 @@ using UnityEngine;
 
 public class InteractableBloodySword : MonoBehaviour, IInteractable
 {
+    [SerializeField] public InteractableBlueberry BlueGate;
     public static Action OnClickBloodCine1;
     private int _totalClicks = 0; 
 
@@ -17,6 +18,7 @@ public class InteractableBloodySword : MonoBehaviour, IInteractable
         {
             Debug.Log("BLOOD CINE 1");
             OnClickBloodCine1.Invoke();
+            BlueGate.bloodySword = true;
             _totalClicks ++;
             
         }

@@ -4,9 +4,10 @@ using UnityEngine;
 
 public class InteractableBlueberry : MonoBehaviour, IInteractable
 {
+    [SerializeField] public bool bloodySword;
     //[SerializeField] public VideoPlayer video;
     public static Action OnClickBlueCine1;
-    private int _totalClicks = 0; 
+    public static Action OnClickBlueCine2;
 
     public void Start()
     {
@@ -15,19 +16,15 @@ public class InteractableBlueberry : MonoBehaviour, IInteractable
 
     public void OnClickAction()
     {
-        if (_totalClicks == 0)
+        if (!bloodySword)
         {
             Debug.Log("BLUE CINE 1");
             OnClickBlueCine1.Invoke();
-            //video.Play();
-            _totalClicks ++;
         }
-        if (_totalClicks == 0)
+        if (bloodySword)
         {
             Debug.Log("BLUE CINE 2");
-            //OnClickBlueCine1.Invoke();
-            //video.Play();
-            _totalClicks ++;
+            OnClickBlueCine2.Invoke();
         }
         else
         {
