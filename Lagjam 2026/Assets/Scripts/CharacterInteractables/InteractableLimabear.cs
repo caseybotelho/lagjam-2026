@@ -8,11 +8,13 @@ public class InteractableLimabear : MonoBehaviour, IInteractable
     [SerializeField] public VideoPlayer video2;
     [SerializeField] public VideoPlayer video3;
     [SerializeField] public GameObject videoSystem;
+    [SerializeField] public bool detectiveID;
     public static Action OnClickLimaCine1;
     public static Action OnClickLimaCine2;
     public static Action OnClickLimaCine3;
 
     private int _totalClicks = 0; 
+    private bool _last = false; 
 
 
     public void Start()
@@ -31,17 +33,18 @@ public class InteractableLimabear : MonoBehaviour, IInteractable
             video1.Play();
             _totalClicks ++;  
         }
-        if (_totalClicks == 1)
+        if (detectiveID)
         {
             Debug.Log("LIMA CINE 2");
             OnClickLimaCine2.Invoke();
             videoSystem.SetActive(true);
             video2.gameObject.SetActive(true);
             video2.Play();
+            _last = true;
             _totalClicks ++;
             
         }
-        if (_totalClicks == 2)
+        if (detectiveID && _last)
         {
             Debug.Log("LIMA CINE 3");
             OnClickLimaCine3.Invoke();
