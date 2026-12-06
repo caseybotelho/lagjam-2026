@@ -1,6 +1,7 @@
 using UnityEngine;
 using System;
 
+
 public class InteractableKey : MonoBehaviour, IInteractable
 {
     public static Action OnClickShake;
