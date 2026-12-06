@@ -5356,6 +5356,10 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 113710439}
+    - target: {fileID: 4372983226657617407, guid: 5847a9e08470ade4dbe6b92ea87efa78, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -67
+      objectReference: {fileID: 0}
     - target: {fileID: 4739104296748639811, guid: 5847a9e08470ade4dbe6b92ea87efa78, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -5450,7 +5454,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7019928479922304960, guid: 5847a9e08470ade4dbe6b92ea87efa78, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7776460293808418685, guid: 5847a9e08470ade4dbe6b92ea87efa78, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
