@@ -205,15 +205,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.29821524, g: 0.2917408, b: 0.41509432, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
-  m_Type: 1
+  m_Sprite: {fileID: -8789564001365818594, guid: ef0dfdd437ad3104190f307a1808fec0, type: 3}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -1116,7 +1116,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cc171de8e11db8b49ba4a807905ca47f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  menunMusic: {fileID: 1063951326}
+  menuMusic: {fileID: 0}
 --- !u!1 &390117821
 GameObject:
   m_ObjectHideFlags: 0
@@ -2870,7 +2870,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: JUST ONE MORE THING
+  m_text: 'The Pinegrove Community Theater Presents: Macbeth'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: a65bc5f9b568b314aabcf5e483f330ec, type: 2}
   m_sharedMaterial: {fileID: -8573815482569657360, guid: a65bc5f9b568b314aabcf5e483f330ec, type: 2}
