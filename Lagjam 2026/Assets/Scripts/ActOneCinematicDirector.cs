@@ -11,8 +11,11 @@ public class ActOneCinematicDirector : MonoBehaviour
     [SerializeField] private PlayableDirector OnClickPosterCine1;
     [SerializeField] private PlayableDirector OnClickPuntherCine1;
     [SerializeField] private PlayableDirector OnClickLimaCine1;
+    [SerializeField] private PlayableDirector OnClickLimaCine2;
+    [SerializeField] private PlayableDirector OnClickLimaCine3;
     [SerializeField] private PlayableDirector OnClickPapaCine1;
     [SerializeField] private PlayableDirector OnClickBlueCine1;
+    [SerializeField] private PlayableDirector OnClickBlueCine2;
     [SerializeField] private PlayableDirector OnClickRoyalCine1;
     [SerializeField] private PlayableDirector OnClickVenessaCine1;
     [SerializeField] private PlayableDirector OnClickCatwalkCine1;
@@ -31,6 +34,8 @@ public class ActOneCinematicDirector : MonoBehaviour
 
         //limabear
         InteractableLimabear.OnClickLimaCine1 += PlayLimaCine1;
+        InteractableLimabear.OnClickLimaCine2 += PlayLimaCine2;
+        InteractableLimabear.OnClickLimaCine3 += PlayLimaCine3;
 
         //papa
         InteractablePapa.OnClickPapaCine1 += PlayPapaCine1;
@@ -76,6 +81,18 @@ public class ActOneCinematicDirector : MonoBehaviour
     {
         OnClickLimaCine1.Play();
         InteractableLimabear.OnClickLimaCine1 -= PlayLimaCine1;
+    }
+
+    private void PlayLimaCine2()
+    {
+        OnClickLimaCine2.Play();
+        InteractableLimabear.OnClickLimaCine2 -= PlayLimaCine2;
+    }
+
+    private void PlayLimaCine3()
+    {
+        OnClickLimaCine3.Play();
+        InteractableLimabear.OnClickLimaCine3 -= PlayLimaCine3;
     }
 
     // Papa

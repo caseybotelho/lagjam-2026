@@ -713,8 +713,11 @@ Transform:
   - {fileID: 5537601}
   - {fileID: 922580333}
   - {fileID: 1224060401}
+  - {fileID: 467681908}
+  - {fileID: 1713650662}
   - {fileID: 1544010077}
   - {fileID: 377750385}
+  - {fileID: 1544472160}
   - {fileID: 646647718}
   - {fileID: 1449677270}
   - {fileID: 931945407}
@@ -739,8 +742,11 @@ MonoBehaviour:
   OnClickPosterCine1: {fileID: 5537602}
   OnClickPuntherCine1: {fileID: 922580334}
   OnClickLimaCine1: {fileID: 1224060402}
+  OnClickLimaCine2: {fileID: 467681909}
+  OnClickLimaCine3: {fileID: 1713650663}
   OnClickPapaCine1: {fileID: 1544010078}
   OnClickBlueCine1: {fileID: 377750386}
+  OnClickBlueCine2: {fileID: 1544472161}
   OnClickRoyalCine1: {fileID: 646647719}
   OnClickVenessaCine1: {fileID: 1449677271}
   OnClickCatwalkCine1: {fileID: 931945408}
@@ -1331,6 +1337,8 @@ PlayableDirector:
   m_SceneBindings:
   - key: {fileID: -8616813772449457999, guid: e0bdc626f69af8b4085b855085f01e60, type: 2}
     value: {fileID: 1469174405}
+  - key: {fileID: 8077912254601309555, guid: e0bdc626f69af8b4085b855085f01e60, type: 2}
+    value: {fileID: 0}
   m_ExposedReferences:
     m_References: []
 --- !u!1 &410087039
@@ -1574,6 +1582,57 @@ VideoPlayer:
   m_WaitForFirstFrame: 1
   m_FrameReadyEventEnabled: 0
   m_VideoShaders: []
+--- !u!1 &467681907
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 467681908}
+  - component: {fileID: 467681909}
+  m_Layer: 0
+  m_Name: LimaCine2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &467681908
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 467681907}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.66896, y: -6.55972, z: -2.033331}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 164550109}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!320 &467681909
+PlayableDirector:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 467681907}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_PlayableAsset: {fileID: 11400000, guid: 0238a644d12404d41894bd52b26430fc, type: 2}
+  m_InitialState: 0
+  m_WrapMode: 2
+  m_DirectorUpdateMode: 1
+  m_InitialTime: 0
+  m_SceneBindings:
+  - key: {fileID: 1646686057818588135, guid: 0238a644d12404d41894bd52b26430fc, type: 2}
+    value: {fileID: 1469174405}
+  m_ExposedReferences:
+    m_References: []
 --- !u!1 &542743434
 GameObject:
   m_ObjectHideFlags: 0
@@ -4493,6 +4552,57 @@ PlayableDirector:
     value: {fileID: 1469174405}
   m_ExposedReferences:
     m_References: []
+--- !u!1 &1544472159
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1544472160}
+  - component: {fileID: 1544472161}
+  m_Layer: 0
+  m_Name: BlueCine2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1544472160
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1544472159}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.66896, y: -6.55972, z: -2.033331}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 164550109}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!320 &1544472161
+PlayableDirector:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1544472159}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_PlayableAsset: {fileID: 11400000, guid: a8b21a897c57d9f469b887f893a291bf, type: 2}
+  m_InitialState: 0
+  m_WrapMode: 2
+  m_DirectorUpdateMode: 1
+  m_InitialTime: 0
+  m_SceneBindings:
+  - key: {fileID: 1429277036380130216, guid: a8b21a897c57d9f469b887f893a291bf, type: 2}
+    value: {fileID: 1469174405}
+  m_ExposedReferences:
+    m_References: []
 --- !u!1 &1643707215
 GameObject:
   m_ObjectHideFlags: 0
@@ -4903,6 +5013,57 @@ Transform:
   - {fileID: 1067701887}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1713650661
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1713650662}
+  - component: {fileID: 1713650663}
+  m_Layer: 0
+  m_Name: LimaCine3
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1713650662
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1713650661}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.66896, y: -6.55972, z: -2.033331}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 164550109}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!320 &1713650663
+PlayableDirector:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1713650661}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_PlayableAsset: {fileID: 11400000, guid: be2b4fd40f7966e438d29be1399bdf9a, type: 2}
+  m_InitialState: 0
+  m_WrapMode: 2
+  m_DirectorUpdateMode: 1
+  m_InitialTime: 0
+  m_SceneBindings:
+  - key: {fileID: 5847893671295520551, guid: be2b4fd40f7966e438d29be1399bdf9a, type: 2}
+    value: {fileID: 1469174405}
+  m_ExposedReferences:
+    m_References: []
 --- !u!1001 &1718833150
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5582,7 +5743,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &2087928555
 Transform:
   m_ObjectHideFlags: 0
