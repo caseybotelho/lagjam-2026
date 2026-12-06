@@ -4,10 +4,7 @@ using UnityEngine.Playables;
 
 public class ActOneCinematicDirector : MonoBehaviour
 {
-    [SerializeField]
-    private PlayableDirector ProfessorCine;
-    [SerializeField]
-    private PlayableDirector LimabearCine;
+    [SerializeField] private PlayableDirector OnClickProfCine1;
 
     void Start()
     {
@@ -16,19 +13,16 @@ public class ActOneCinematicDirector : MonoBehaviour
 
     private void SubscribeToStoryEvents()
     {
+        //professor
         InteractableProfessor.OnClickProfCine1 += PlayProfCine1;
-        //InteractableLimabear.OnClickLimaCine1 += PlayLimaCine1;
     }
     
+
+    // Professor
     private void PlayProfCine1()
     {
-        ProfessorCine.Play();
+        OnClickProfCine1.Play();
         InteractableProfessor.OnClickProfCine1 -= PlayProfCine1;
     }
-    
-    private void PlayLimaCine1()
-    {
-        //LimaCine.Play();
-        //InteractableLimabear.OnClickLimaCine1 -= PlayLimaCine1;
-    }
+
 }
