@@ -4,9 +4,11 @@ using UnityEngine;
 
 public class InteractablePapa : MonoBehaviour, IInteractable
 {
+    [SerializeField] public VideoPlayer video;
+    [SerializeField] public GameObject videoSystem;
+
     public static Action OnClickPapaCine1;
     private int _totalClicks = 0; 
-    [SerializeField] public VideoPlayer video;
 
     public void Start()
     {
@@ -15,17 +17,14 @@ public class InteractablePapa : MonoBehaviour, IInteractable
 
     public void OnClickAction()
     {
-        if (_totalClicks == 0)
-        {
+        //if (_totalClicks == 0)
+        //{
             Debug.Log("PAPA CINE 1");
             OnClickPapaCine1.Invoke();
+            videoSystem.SetActive(true);
+            video.gameObject.SetActive(true);
             video.Play();
-            _totalClicks ++;
-            
-        }
-        else
-        {
-            Debug.Log("I don't have anything else to say to you");
-        }
+            _totalClicks ++; 
+        //}
     }
 }
