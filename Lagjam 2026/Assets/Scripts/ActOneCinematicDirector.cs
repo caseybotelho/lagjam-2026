@@ -15,6 +15,7 @@ public class ActOneCinematicDirector : MonoBehaviour
     [SerializeField] private PlayableDirector OnClickBlueCine1;
     [SerializeField] private PlayableDirector OnClickRoyalCine1;
     [SerializeField] private PlayableDirector OnClickVenessaCine1;
+    [SerializeField] private PlayableDirector OnClickMikeBathCine1;
     [SerializeField] private PlayableDirector OnClickCatwalkCine1;
 
     void Start()
