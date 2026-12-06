@@ -125,4 +125,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 91c92d549e45e7a4ea361060bb91f44a, type: 3}
   m_Name: SubtitleClip
   m_EditorClassIdentifier: Assembly-CSharp::SubtitleClip
-  subtitleText: Prof Dialogue 1
+  subtitleText: Professor Dr. Persimmons II
