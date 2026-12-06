@@ -7,7 +7,7 @@ public class InteractableProfessor : MonoBehaviour, IInteractable
 
     public void OnClickAction()
     {
-        Debug.Log("PERSIMMON FARTS");
+        Debug.Log("PROFESSOR");
         OnClickProfCine1.Invoke();
     }
 }
