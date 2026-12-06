@@ -226,6 +226,11 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 4447219761927604325, guid: eb15c007cd6c00348b04387590789a93, type: 3}
   m_PrefabInstance: {fileID: 8338934103061788571}
   m_PrefabAsset: {fileID: 0}
+--- !u!4 &91171627 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2201537521351069011, guid: eb15c007cd6c00348b04387590789a93, type: 3}
+  m_PrefabInstance: {fileID: 8338934103061788571}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &100492673
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -482,6 +487,88 @@ Transform:
   - {fileID: 863971724}
   m_Father: {fileID: 1957675042}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &125237307
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 125237308}
+  - component: {fileID: 125237310}
+  - component: {fileID: 125237309}
+  m_Layer: 0
+  m_Name: Limabearvid3
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &125237308
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 125237307}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: -0.16000032, z: 1.5999994}
+  m_LocalScale: {x: 0.44119555, y: 0.61707, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 91171627}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &125237309
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 125237307}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 46a4b5dae242f7a4981e4bc170a7185b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnVideoEnd
+  videoSystem: {fileID: 91171626}
+--- !u!328 &125237310
+VideoPlayer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 125237307}
+  m_Enabled: 1
+  m_VideoClip: {fileID: 32900000, guid: a396f2f8511a667469191f804d588d39, type: 3}
+  m_TargetCameraAlpha: 1
+  m_TargetCamera3DLayout: 0
+  m_TargetCamera: {fileID: 0}
+  m_TargetTexture: {fileID: 8400000, guid: 2ca1d1543561fa142baaef953d1da4b7, type: 2}
+  m_TimeReference: 0
+  m_TargetMaterialRenderer: {fileID: 860808849}
+  m_TargetMaterialProperty: _MainTex
+  m_RenderMode: 2
+  m_AspectRatio: 2
+  m_DataSource: 0
+  m_TimeUpdateMode: 2
+  m_PlaybackSpeed: 1
+  m_AudioOutputMode: 2
+  m_TargetAudioSources:
+  - {fileID: 0}
+  m_DirectAudioVolumes:
+  - 1
+  m_Url: 
+  m_EnabledAudioTracks: 01o
+  m_DirectAudioMutes: 00o
+  m_ControlledAudioTrackCount: 1
+  m_PlayOnAwake: 0
+  m_SkipOnDrop: 1
+  m_Looping: 0
+  m_WaitForFirstFrame: 1
+  m_FrameReadyEventEnabled: 0
+  m_VideoShaders: []
 --- !u!1 &150817353
 GameObject:
   m_ObjectHideFlags: 0
@@ -861,6 +948,88 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &314953087
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 314953088}
+  - component: {fileID: 314953090}
+  - component: {fileID: 314953089}
+  m_Layer: 0
+  m_Name: Limabearvid2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &314953088
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 314953087}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: -0.16000032, z: 1.5999994}
+  m_LocalScale: {x: 0.44119555, y: 0.61707, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 91171627}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &314953089
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 314953087}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 46a4b5dae242f7a4981e4bc170a7185b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnVideoEnd
+  videoSystem: {fileID: 91171626}
+--- !u!328 &314953090
+VideoPlayer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 314953087}
+  m_Enabled: 1
+  m_VideoClip: {fileID: 32900000, guid: 01c868fe7dd0c9d4a94a7952064d9f08, type: 3}
+  m_TargetCameraAlpha: 1
+  m_TargetCamera3DLayout: 0
+  m_TargetCamera: {fileID: 0}
+  m_TargetTexture: {fileID: 8400000, guid: 2ca1d1543561fa142baaef953d1da4b7, type: 2}
+  m_TimeReference: 0
+  m_TargetMaterialRenderer: {fileID: 860808849}
+  m_TargetMaterialProperty: _MainTex
+  m_RenderMode: 2
+  m_AspectRatio: 2
+  m_DataSource: 0
+  m_TimeUpdateMode: 2
+  m_PlaybackSpeed: 1
+  m_AudioOutputMode: 2
+  m_TargetAudioSources:
+  - {fileID: 0}
+  m_DirectAudioVolumes:
+  - 1
+  m_Url: 
+  m_EnabledAudioTracks: 01o
+  m_DirectAudioMutes: 00o
+  m_ControlledAudioTrackCount: 1
+  m_PlayOnAwake: 0
+  m_SkipOnDrop: 1
+  m_Looping: 0
+  m_WaitForFirstFrame: 1
+  m_FrameReadyEventEnabled: 0
+  m_VideoShaders: []
 --- !u!1 &330585543
 GameObject:
   m_ObjectHideFlags: 0
@@ -2526,6 +2695,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 84fef416df26ab840adf77c5ab1552bc, type: 3}
   m_PrefabInstance: {fileID: 833321172}
   m_PrefabAsset: {fileID: 0}
+--- !u!23 &860808849 stripped
+MeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 910543932896956406, guid: eb15c007cd6c00348b04387590789a93, type: 3}
+  m_PrefabInstance: {fileID: 8338934103061788571}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &863971723
 GameObject:
   m_ObjectHideFlags: 0
@@ -3432,6 +3606,88 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1154497482}
   m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &1182608855
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1182608856}
+  - component: {fileID: 1182608858}
+  - component: {fileID: 1182608857}
+  m_Layer: 0
+  m_Name: Limabearvid1
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1182608856
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1182608855}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: -0.16000032, z: 1.5999994}
+  m_LocalScale: {x: 0.44119555, y: 0.61707, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 91171627}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1182608857
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1182608855}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 46a4b5dae242f7a4981e4bc170a7185b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnVideoEnd
+  videoSystem: {fileID: 91171626}
+--- !u!328 &1182608858
+VideoPlayer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1182608855}
+  m_Enabled: 1
+  m_VideoClip: {fileID: 32900000, guid: 597b336f051b35f48bd06d4aa7fb66e1, type: 3}
+  m_TargetCameraAlpha: 1
+  m_TargetCamera3DLayout: 0
+  m_TargetCamera: {fileID: 0}
+  m_TargetTexture: {fileID: 8400000, guid: 2ca1d1543561fa142baaef953d1da4b7, type: 2}
+  m_TimeReference: 0
+  m_TargetMaterialRenderer: {fileID: 860808849}
+  m_TargetMaterialProperty: _MainTex
+  m_RenderMode: 2
+  m_AspectRatio: 2
+  m_DataSource: 0
+  m_TimeUpdateMode: 2
+  m_PlaybackSpeed: 1
+  m_AudioOutputMode: 2
+  m_TargetAudioSources:
+  - {fileID: 0}
+  m_DirectAudioVolumes:
+  - 1
+  m_Url: 
+  m_EnabledAudioTracks: 01o
+  m_DirectAudioMutes: 00o
+  m_ControlledAudioTrackCount: 1
+  m_PlayOnAwake: 0
+  m_SkipOnDrop: 1
+  m_Looping: 0
+  m_WaitForFirstFrame: 1
+  m_FrameReadyEventEnabled: 0
+  m_VideoShaders: []
 --- !u!1 &1224060400
 GameObject:
   m_ObjectHideFlags: 0
@@ -5357,7 +5613,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 37fa044c584cad44ca2074bb62318ba5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractableLimabear
-  video: {fileID: 1067701888}
+  video: {fileID: 1182608858}
 --- !u!1 &2114622119
 GameObject:
   m_ObjectHideFlags: 0
@@ -5678,7 +5934,16 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 2201537521351069011, guid: eb15c007cd6c00348b04387590789a93, type: 3}
+      insertIndex: 2
+      addedObject: {fileID: 1182608856}
+    - targetCorrespondingSourceObject: {fileID: 2201537521351069011, guid: eb15c007cd6c00348b04387590789a93, type: 3}
+      insertIndex: 3
+      addedObject: {fileID: 314953088}
+    - targetCorrespondingSourceObject: {fileID: 2201537521351069011, guid: eb15c007cd6c00348b04387590789a93, type: 3}
+      insertIndex: 4
+      addedObject: {fileID: 125237308}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 797932003064182278, guid: eb15c007cd6c00348b04387590789a93, type: 3}
       insertIndex: -1
