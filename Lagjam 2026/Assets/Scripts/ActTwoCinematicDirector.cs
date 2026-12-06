@@ -17,6 +17,7 @@ public class ActTwoCinematicDirector : MonoBehaviour
     [SerializeField] private PlayableDirector OnClickTrashA2Cine1;
     [SerializeField] private PlayableDirector OnClickVaseA2Cine1;
     [SerializeField] private PlayableDirector OnClickMikeA2Cine1;
+    [SerializeField] private PlayableDirector OnClickBloodA2Cine1;
 
     void Start()
     {
@@ -62,6 +63,8 @@ public class ActTwoCinematicDirector : MonoBehaviour
         InteractableTrashA2.OnClickTrashA2Cine1 += PlayTrashA2Cine1;
         //vase
         InteractableVaseA2.OnClickVaseA2Cine1 += PlayVaseA2Cine1;
+        //bloody sword
+        InteractableBloodySwordA2.OnClickBloodA2Cine1 += PlayBloodA2Cine1;
     }
     
 
@@ -158,5 +161,12 @@ public class ActTwoCinematicDirector : MonoBehaviour
     {
         OnClickVaseA2Cine1.Play();
         InteractableVaseA2.OnClickVaseA2Cine1 -= PlayVaseA2Cine1;
+    }
+
+    //Bloody Sword
+    private void PlayBloodA2Cine1()
+    {
+        OnClickBloodA2Cine1.Play();
+        InteractableBloodySwordA2.OnClickBloodA2Cine1 -= PlayBloodA2Cine1;
     }
 }
