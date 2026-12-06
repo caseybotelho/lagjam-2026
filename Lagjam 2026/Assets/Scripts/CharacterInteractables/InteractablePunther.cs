@@ -17,8 +17,8 @@ public class InteractablePunther : MonoBehaviour, IInteractable
         {
             Debug.Log("PUNTHER CINE 1");
             OnClickPuntherCine1.Invoke();
+            gameObject.SetActive(false);       
             _totalClicks ++;
-            
         }
         else
         {

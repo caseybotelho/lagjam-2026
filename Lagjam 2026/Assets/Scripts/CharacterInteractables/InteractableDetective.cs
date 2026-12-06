@@ -19,7 +19,8 @@ public class InteractableDetective : MonoBehaviour, IInteractable
             Debug.Log("DETECT CINE 1");
             OnClickDetectCine1.Invoke();
             _totalClicks ++;
-            LimaGate.detectiveID = true;          
+            LimaGate.detectiveID = true;  
+            gameObject.SetActive(false);        
         }
         else
         {

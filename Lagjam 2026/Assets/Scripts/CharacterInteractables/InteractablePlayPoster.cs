@@ -17,6 +17,7 @@ public class InteractablePlayPoster : MonoBehaviour, IInteractable
         {
             Debug.Log("POSTER CINE 1");
             OnClickPosterCine1.Invoke();
+            gameObject.SetActive(false);       
             _totalClicks ++;
             
         }

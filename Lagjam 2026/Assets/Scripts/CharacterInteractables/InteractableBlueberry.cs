@@ -25,6 +25,7 @@ public class InteractableBlueberry : MonoBehaviour, IInteractable
         {
             Debug.Log("BLUE CINE 2");
             OnClickBlueCine2.Invoke();
+            gameObject.SetActive(false);        
         }
         else
         {

@@ -25,6 +25,8 @@ public class InteractableVenessa : MonoBehaviour, IInteractable
             video.gameObject.SetActive(true);
             video.Play();
             _totalClicks ++;
+            gameObject.SetActive(false);        
+
             
         }
         else

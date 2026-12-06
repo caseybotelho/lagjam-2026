@@ -51,7 +51,8 @@ public class InteractableLimabear : MonoBehaviour, IInteractable
             videoSystem.SetActive(true);
             video3.gameObject.SetActive(true);
             video3.Play();
-            _totalClicks ++;    
+            _totalClicks ++;   
+            gameObject.SetActive(false);        
         }
         else
         {

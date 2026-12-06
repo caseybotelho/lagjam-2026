@@ -19,6 +19,7 @@ public class InteractableScript : MonoBehaviour, IInteractable
             Debug.Log("SCRIPT CINE 1");
             OnClickScriptCine1.Invoke();
             LimaGate.scriptID = true;          
+            gameObject.SetActive(false);       
             _totalClicks ++;
             
         }

@@ -26,6 +26,7 @@ public class InteractableProfessor : MonoBehaviour, IInteractable
             video.Play();
             //make scaffolding active
             _totalClicks ++;
+            gameObject.SetActive(false);        
             
         }
         else

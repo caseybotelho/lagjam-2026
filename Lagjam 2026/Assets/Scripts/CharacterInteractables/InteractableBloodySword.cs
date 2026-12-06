@@ -20,7 +20,7 @@ public class InteractableBloodySword : MonoBehaviour, IInteractable
             OnClickBloodCine1.Invoke();
             BlueGate.bloodySword = true;
             _totalClicks ++;
-            
+            gameObject.SetActive(false);        
         }
         else
         {
