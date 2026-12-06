@@ -77,7 +77,7 @@ AnimatorState:
   m_MirrorParameterActive: 0
   m_CycleOffsetParameterActive: 0
   m_TimeParameterActive: 0
-  m_Motion: {fileID: 7400000, guid: bbba34fd3dd642e4fb813efbe351a36b, type: 2}
+  m_Motion: {fileID: 7400000, guid: 8a1361c4784c53a4ca7171cb4d50a2d6, type: 2}
   m_Tag: 
   m_SpeedParameter: 
   m_MirrorParameter: 
@@ -95,14 +95,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ea807a27e01632b4eb396d553cbd346a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::idleAnimController
-  _timeUntilNext: 2
 --- !u!91 &9100000
 AnimatorController:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: GFX
+  m_Name: limabear
   serializedVersion: 6
   m_AnimatorParameters:
   - m_Name: NextAnim
@@ -145,10 +144,10 @@ AnimatorStateMachine:
     m_Position: {x: 290, y: 130, z: 0}
   - serializedVersion: 1
     m_State: {fileID: 3032570254876913666}
-    m_Position: {x: 470, y: -10, z: 0}
+    m_Position: {x: 460, y: -10, z: 0}
   - serializedVersion: 1
     m_State: {fileID: -7825672650485458989}
-    m_Position: {x: 440, y: 280, z: 0}
+    m_Position: {x: 420, y: 280, z: 0}
   m_ChildStateMachines: []
   m_AnyStateTransitions: []
   m_EntryTransitions: []
@@ -202,7 +201,7 @@ AnimatorState:
   m_MirrorParameterActive: 0
   m_CycleOffsetParameterActive: 0
   m_TimeParameterActive: 0
-  m_Motion: {fileID: 7400000, guid: 7d6a4241a68ce2d4d99884570308ecb1, type: 2}
+  m_Motion: {fileID: 7400000, guid: a5a1e91dbe1f85746af6cda6a8ca6bb2, type: 2}
   m_Tag: 
   m_SpeedParameter: 
   m_MirrorParameter: 
@@ -231,7 +230,7 @@ AnimatorState:
   m_MirrorParameterActive: 0
   m_CycleOffsetParameterActive: 0
   m_TimeParameterActive: 0
-  m_Motion: {fileID: 7400000, guid: 8a6c231aa8f73374fb1777a3305ab50f, type: 2}
+  m_Motion: {fileID: 7400000, guid: 49161b4481bdf7d4eab3518e816ced57, type: 2}
   m_Tag: 
   m_SpeedParameter: 
   m_MirrorParameter: 
