@@ -42,6 +42,7 @@ public class ActOneCinematicDirector : MonoBehaviour
 
         //blueberry
         InteractableBlueberry.OnClickBlueCine1 += PlayBlueCine1;
+        InteractableBlueberry.OnClickBlueCine2 += PlayBlueCine2;
 
         //royal
         InteractableRoyal.OnClickRoyalCine1 += PlayRoyalCine1;
@@ -107,6 +108,13 @@ public class ActOneCinematicDirector : MonoBehaviour
     {
         OnClickBlueCine1.Play();
         InteractableBlueberry.OnClickBlueCine1 -= PlayBlueCine1;
+    }
+
+    // Blueberry
+    private void PlayBlueCine2()
+    {
+        OnClickBlueCine2.Play();
+        InteractableBlueberry.OnClickBlueCine2 -= PlayBlueCine2;
     }
 
     // Royal

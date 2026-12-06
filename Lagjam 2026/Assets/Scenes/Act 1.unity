@@ -4605,6 +4605,8 @@ PlayableDirector:
   m_SceneBindings:
   - key: {fileID: 1429277036380130216, guid: a8b21a897c57d9f469b887f893a291bf, type: 2}
     value: {fileID: 1469174405}
+  - key: {fileID: 5279790340315500863, guid: a8b21a897c57d9f469b887f893a291bf, type: 2}
+    value: {fileID: 0}
   m_ExposedReferences:
     m_References: []
 --- !u!1 &1643707215
