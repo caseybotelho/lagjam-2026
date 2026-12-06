@@ -82,7 +82,7 @@ public class ActOneCinematicDirector : MonoBehaviour
     private void PlayPapaCine1()
     {
         OnClickPapaCine1.Play();
-        InteractablePapa.OnClickPapaCine1 -= PlayPapaCine1;
+        //InteractablePapa.OnClickPapaCine1 -= PlayPapaCine1;
     }
 
     // Blueberry
