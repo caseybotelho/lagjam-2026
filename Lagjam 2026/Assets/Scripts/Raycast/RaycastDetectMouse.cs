@@ -20,7 +20,7 @@ public class RaycastDetectMouse : MonoBehaviour
         }
         else
         {
-            Debug.Log("we diddn't hit nothin");
+            Debug.Log("we didn't hit nothin");
         }
     }
 }
