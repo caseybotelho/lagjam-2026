@@ -43,6 +43,7 @@ GameObject:
   - component: {fileID: 3738134832518509471}
   - component: {fileID: 4285800611807217889}
   - component: {fileID: 3716063096283471124}
+  - component: {fileID: 1580927196736087412}
   m_Layer: 0
   m_Name: GFX
   m_TagString: Untagged
@@ -139,3 +140,25 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SpriteBillboard
   freezeXZAxis: 1
   TargetCamera: {fileID: 0}
+--- !u!95 &1580927196736087412
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5484593402213792036}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 2c66845353cec6f4ca583315c3080aeb, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
