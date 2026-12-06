@@ -7,6 +7,8 @@ public class InteractableProfessor : MonoBehaviour, IInteractable
     public static Action OnClickProfCine1;
     private int _totalClicks = 0; 
     [SerializeField] public VideoPlayer video;
+    [SerializeField] public GameObject videoSystem;
+
 
     public void Start()
     {
@@ -19,6 +21,8 @@ public class InteractableProfessor : MonoBehaviour, IInteractable
         {
             Debug.Log("PROF CINE 1");
             OnClickProfCine1.Invoke();
+            videoSystem.SetActive(true);
+            video.gameObject.SetActive(true);
             video.Play();
             _totalClicks ++;
             
