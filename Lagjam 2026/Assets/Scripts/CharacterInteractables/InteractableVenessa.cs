@@ -4,9 +4,11 @@ using UnityEngine;
 
 public class InteractableVenessa : MonoBehaviour, IInteractable
 {
+    [SerializeField] public VideoPlayer video;
+    [SerializeField] public GameObject videoSystem;
+
     public static Action OnClickVenessaCine1;
     private int _totalClicks = 0; 
-    [SerializeField] public VideoPlayer video;
 
     public void Start()
     {
@@ -19,6 +21,8 @@ public class InteractableVenessa : MonoBehaviour, IInteractable
         {
             Debug.Log("VENESSA CINE 1");
             OnClickVenessaCine1.Invoke();
+            videoSystem.SetActive(true);
+            video.gameObject.SetActive(true);
             video.Play();
             _totalClicks ++;
             

@@ -4,11 +4,11 @@ using UnityEngine;
 
 public class InteractableProfessor : MonoBehaviour, IInteractable
 {
-    public static Action OnClickProfCine1;
-    private int _totalClicks = 0; 
     [SerializeField] public VideoPlayer video;
     [SerializeField] public GameObject videoSystem;
 
+    public static Action OnClickProfCine1;
+    private int _totalClicks = 0; 
 
     public void Start()
     {
@@ -24,6 +24,7 @@ public class InteractableProfessor : MonoBehaviour, IInteractable
             videoSystem.SetActive(true);
             video.gameObject.SetActive(true);
             video.Play();
+            //make scaffolding active
             _totalClicks ++;
             
         }
