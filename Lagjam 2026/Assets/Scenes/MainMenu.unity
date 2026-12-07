@@ -1116,7 +1116,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cc171de8e11db8b49ba4a807905ca47f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  menuMusic: {fileID: 0}
+  menuMusic: {fileID: 1063951326}
 --- !u!1 &390117821
 GameObject:
   m_ObjectHideFlags: 0

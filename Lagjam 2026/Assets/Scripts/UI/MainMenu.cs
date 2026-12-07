@@ -9,6 +9,7 @@ public class MainMenu : MonoBehaviour
     {
         menuMusic.Stop();
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
+        //SceneManager.LoadScene(SceneManager.GetActiveScene().1);
     }
 
     public void QuitGame()
