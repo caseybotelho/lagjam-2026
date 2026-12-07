@@ -6,6 +6,8 @@ public class InteractableProfessor : MonoBehaviour, IInteractable
 {
     [SerializeField] public VideoPlayer video;
     [SerializeField] public GameObject videoSystem;
+    [SerializeField] public GameObject catwalk;
+    [SerializeField] public GameObject catwalkInteract;
 
     public static Action OnClickProfCine1;
     private int _totalClicks = 0; 
@@ -25,6 +27,8 @@ public class InteractableProfessor : MonoBehaviour, IInteractable
             video.gameObject.SetActive(true);
             video.Play();
             //make scaffolding active
+            catwalk.SetActive(true);
+            catwalkInteract.SetActive(true);
             _totalClicks ++;
             gameObject.SetActive(false);        
             

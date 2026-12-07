@@ -3,8 +3,13 @@ using System;
 
 public class InteractableCatwalk : MonoBehaviour, IInteractable
 {
+    [SerializeField] GameObject catwalk;
+    [SerializeField] GameObject catwalkBroken;
+    
     public static Action OnClickCatwalkCine1;
     private int _totalClicks = 0; 
+    //public bool broken = false;
+
 
     public void Start()
     {
@@ -17,6 +22,9 @@ public class InteractableCatwalk : MonoBehaviour, IInteractable
         {
             Debug.Log("CATWALK CINE 1");
             OnClickCatwalkCine1.Invoke();
+            //catwalk.SetActive(false);
+            //catwalkBroken.SetActive(true);
+            gameObject.SetActive(false);       
             _totalClicks ++;
             
         }
