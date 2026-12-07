@@ -5,6 +5,7 @@ using UnityEngine.SceneManagement;
 
 public class OnVideoEndIntro : MonoBehaviour
 {
+    /* 
     VideoPlayer video;
     [SerializeField] public GameObject videoSystem;
 
@@ -20,5 +21,11 @@ public class OnVideoEndIntro : MonoBehaviour
         videoSystem.SetActive(false);
         SceneManager.LoadScene("Act 1");
     }
+    */
+    private void Awake()
+    {
+        SceneManager.LoadScene("Act 1");
+    }
+
 
 }
